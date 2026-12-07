@@ -1,1 +1,174 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" role="img" aria-labelledby="title desc"><title id="title">I2CScanner</title><desc id="desc">Probe the Arduino Wire bus, check I2C device addresses and invoke callbacks.</desc><rect width="960" height="240" rx="22" fill="#101c2e"/><path d="M600 165L640 100L680 142L720 65L760 110L800 88L850 135L910 72" fill="none" stroke="#334d6b" stroke-width="5"/><path d="M600 150L650 135L700 110L750 105L800 110L850 105L910 98" fill="none" stroke="#6ee7c0" stroke-width="5"/><g font-family="Arial,sans-serif"><text x="45" y="95" font-size="46" font-weight="700" fill="#eff6ff">I2CScanner</text><text x="47" y="139" font-size="21" fill="#b9ccdf">Find addresses. Check presence. Run callbacks.</text><text x="47" y="193" font-size="16" fill="#6ee7c0">WIRE BUS  /  ARDUINO</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="480" viewBox="0 0 1440 480" role="img" aria-labelledby="title desc">
+<title id="title">I2CScanner &#8212; find who answers</title>
+<desc id="desc">An illustrative map of all 128 seven-bit addresses. Addresses 0x3C and 0x68 acknowledge; other addresses do not respond.</desc>
+<rect width="1440" height="480" fill="#f5f3ec"/>
+<text x="64" y="54" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="400" fill="#172125" text-anchor="start" letter-spacing="1.5">ARDUINO  /  I2C COMMUNICATION</text>
+<text x="58" y="182" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" fill="#172125" text-anchor="start" letter-spacing="-5">I2C</text>
+<text x="58" y="279" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="700" fill="#172125" text-anchor="start" letter-spacing="-5">Scanner</text>
+<text x="65" y="342" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#172125" text-anchor="start" >Find who answers.</text>
+<circle cx="74" cy="417" r="8" fill="#bdf25d" stroke="#172125" stroke-width="1.5"/>
+<text x="95" y="424" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#172125" text-anchor="start" >0x3C</text>
+<circle cx="229" cy="417" r="8" fill="#bdf25d" stroke="#172125" stroke-width="1.5"/>
+<text x="250" y="424" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#172125" text-anchor="start" >0x68</text>
+<text x="580" y="54" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="400" fill="#172125" text-anchor="start" >THE 7-BIT ADDRESS SPACE</text>
+<text x="650" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >0</text>
+<text x="694" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >1</text>
+<text x="738" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >2</text>
+<text x="782" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >3</text>
+<text x="826" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >4</text>
+<text x="870" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >5</text>
+<text x="914" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >6</text>
+<text x="958" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >7</text>
+<text x="1002" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >8</text>
+<text x="1046" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >9</text>
+<text x="1090" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >A</text>
+<text x="1134" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >B</text>
+<text x="1178" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >C</text>
+<text x="1222" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >D</text>
+<text x="1266" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >E</text>
+<text x="1310" y="99" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="middle" >F</text>
+<text x="610" y="137" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="400" fill="#6b7778" text-anchor="end" >00</text>
+<circle cx="650" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="694" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="738" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="782" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="826" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="870" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="914" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="958" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="1002" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="1046" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="1090" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="1134" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="1178" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="1222" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="1266" cy="132" r="3.8" fill="#bbc3bd" />
+<circle cx="1310" cy="132" r="3.8" fill="#bbc3bd" />
+<text x="610" y="172" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="400" fill="#6b7778" text-anchor="end" >10</text>
+<circle cx="650" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="694" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="738" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="782" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="826" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="870" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="914" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="958" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="1002" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="1046" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="1090" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="1134" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="1178" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="1222" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="1266" cy="167" r="3.8" fill="#bbc3bd" />
+<circle cx="1310" cy="167" r="3.8" fill="#bbc3bd" />
+<text x="610" y="207" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="400" fill="#6b7778" text-anchor="end" >20</text>
+<circle cx="650" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="694" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="738" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="782" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="826" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="870" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="914" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="958" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="1002" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="1046" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="1090" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="1134" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="1178" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="1222" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="1266" cy="202" r="3.8" fill="#bbc3bd" />
+<circle cx="1310" cy="202" r="3.8" fill="#bbc3bd" />
+<text x="610" y="242" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="400" fill="#6b7778" text-anchor="end" >30</text>
+<circle cx="650" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="694" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="738" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="782" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="826" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="870" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="914" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="958" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="1002" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="1046" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="1090" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="1134" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="1178" cy="237" r="14" fill="#bdf25d" stroke="#172125" stroke-width="1.5"/>
+<circle cx="1178" cy="237" r="3" fill="#172125" />
+<circle cx="1222" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="1266" cy="237" r="3.8" fill="#bbc3bd" />
+<circle cx="1310" cy="237" r="3.8" fill="#bbc3bd" />
+<text x="610" y="277" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="400" fill="#6b7778" text-anchor="end" >40</text>
+<circle cx="650" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="694" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="738" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="782" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="826" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="870" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="914" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="958" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="1002" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="1046" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="1090" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="1134" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="1178" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="1222" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="1266" cy="272" r="3.8" fill="#bbc3bd" />
+<circle cx="1310" cy="272" r="3.8" fill="#bbc3bd" />
+<text x="610" y="312" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="400" fill="#6b7778" text-anchor="end" >50</text>
+<circle cx="650" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="694" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="738" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="782" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="826" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="870" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="914" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="958" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="1002" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="1046" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="1090" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="1134" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="1178" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="1222" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="1266" cy="307" r="3.8" fill="#bbc3bd" />
+<circle cx="1310" cy="307" r="3.8" fill="#bbc3bd" />
+<text x="610" y="347" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="400" fill="#6b7778" text-anchor="end" >60</text>
+<circle cx="650" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="694" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="738" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="782" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="826" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="870" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="914" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="958" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="1002" cy="342" r="14" fill="#bdf25d" stroke="#172125" stroke-width="1.5"/>
+<circle cx="1002" cy="342" r="3" fill="#172125" />
+<circle cx="1046" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="1090" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="1134" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="1178" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="1222" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="1266" cy="342" r="3.8" fill="#bbc3bd" />
+<circle cx="1310" cy="342" r="3.8" fill="#bbc3bd" />
+<text x="610" y="382" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="400" fill="#6b7778" text-anchor="end" >70</text>
+<circle cx="650" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="694" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="738" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="782" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="826" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="870" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="914" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="958" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="1002" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="1046" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="1090" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="1134" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="1178" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="1222" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="1266" cy="377" r="3.8" fill="#bbc3bd" />
+<circle cx="1310" cy="377" r="3.8" fill="#bbc3bd" />
+<line x1="580" y1="395" x2="1330" y2="395" stroke="#c7ccc5" stroke-width="1" />
+<circle cx="589" cy="422" r="4" fill="#bbc3bd" />
+<text x="604" y="428" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="start" >NO RESPONSE</text>
+<circle cx="828" cy="422" r="7" fill="#bdf25d" stroke="#172125"/>
+<text x="845" y="428" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#172125" text-anchor="start" >ACK</text>
+<text x="1330" y="428" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="400" fill="#6b7778" text-anchor="end" >ILLUSTRATIVE SCAN</text>
+</svg>
