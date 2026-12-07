@@ -1,20 +1,9 @@
-#######################################
-# Syntax Coloring Map MyName
-#######################################
-
-#######################################
-# Datatypes (KEYWORD1)
-#######################################
 I2CScanner	KEYWORD1
-
-#######################################
-# Methods and Functions (KEYWORD2)
-#######################################
+I2C_Callback	KEYWORD1
 Init	KEYWORD2
 Scan	KEYWORD2
 Check	KEYWORD2
 Execute	KEYWORD2
-
-#######################################
-# Constants (LITERAL1)
-#######################################
+Devices_Count	KEYWORD2
+Low_Address	KEYWORD2
+High_Address	KEYWORD2
